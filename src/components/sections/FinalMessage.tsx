@@ -76,7 +76,6 @@ function Universe({ onClose }: { onClose: () => void }) {
 
       <div className="relative z-10 grid h-full place-items-center px-6 text-center">
         <motion.div initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ delay: 0.6, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}>
-          <p className="label mb-3 text-paper/60">Au centre de tout</p>
           <p className="display-wide text-[18vw] leading-[0.8] text-honey md:text-[11vw]">{claire.firstName}</p>
           <p lang="fr" className="serif-i mt-4 text-2xl md:text-3xl">Joyeux anniversaire.</p>
           <p className="label mt-3 text-paper/60">{letter.closing}</p>
